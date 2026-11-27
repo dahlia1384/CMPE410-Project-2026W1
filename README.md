@@ -1,7 +1,7 @@
 # CVE-2022-2590 — Dirty COW Restricted to Shared Memory (shmem/tmpfs)
 
 CMPE 410 – Network Security and Encryption · Course Project
-Author: <DAHLIA MOHAMMADI> (<10915528>)  
+Author: DAHLIA MOHAMMADI (Student ID: 10915528) 
 
 A hands-on analysis and proof-of-concept reproduction of **CVE-2022-2590**, a
 copy-on-write (COW) race condition in the Linux kernel that lets an
